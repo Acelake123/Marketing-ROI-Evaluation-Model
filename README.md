@@ -1,4 +1,4 @@
-# Marketing Campaign Performance Analysis
+# Marketing ROI Evaluation Model
 
 > A full-scale analytical project uncovering performance trends across channels, customer segments, and time — powered by Python, Power BI, and DAX.
 
@@ -34,28 +34,26 @@ The work demonstrates practical expertise in data wrangling, exploratory data an
 ## Repository Structure
 
 ```
-MARKETING-CAMPAIGN-ANALYSIS/
+MARKETING-ROI-EVALUATION-MODEL/
 │
-├── Assets/
-│   ├── Images/
-│   │   ├── dashboard1.png              # Executive Overview page screenshot
-│   │   ├── dashboard2.png              # Channel & Audience Summary page screenshot
-│   │   └── dashboard3.png              # Time & Segment Trends page screenshot
-│   │
-│   └── Pdfs/
-│       ├── Marketing Campaign Report 1.pdf
-│       ├── Marketing Campaign Report 2.pdf
-│       └── Marketing Campaign Report 3.pdf
+├── ROI-Model-Assets/
+│   ├── Marketing-ROI-Evaluation-Code.pdf       # Python notebook exported as PDF
+│   ├── Marketing-ROI-Evaluation-Dashboard.pdf  # Dashboard exported as PDF
+│   └── Marketing-ROI-Evaluation-Report.pdf     # Full project report PDF
+│   └── Image.png                               # Strategic plan image
+|
+├── ROI-Model-Code/
+│   └── marketing_roi_evaluation_model.ipynb    # Python notebook — EDA, cleaning, feature engineering
 │
-├── Code/
-│   └── Marketing Campaign Analysis.ipynb  # Python notebook — EDA, cleaning, feature engineering
+├── ROI-Model-Dashboards/
+│   ├── ROI-Dashboard-1.png                     # Executive Overview page screenshot
+│   ├── ROI-Dashboard-2.png                     # Channel & Audience Summary page screenshot
+│   └── ROI-Dashboard-3.png                     # Time & Segment Trends page screenshot
 │
-├── Data/
-│   └── marketing_campaign.csv              # Raw campaign dataset
+├── ROI-Model-Data/
+│   └── marketing_roi_evaluation_data.xlsx      # Raw campaign dataset
 │
-├── Power-BI-dashboard/
-│   └── Marketing Campaign Dashboard.pbix  # Interactive Power BI dashboard file
-│
+├── .gitignore
 └── README.md
 ```
 
@@ -64,13 +62,13 @@ MARKETING-CAMPAIGN-ANALYSIS/
 ## Dashboard Previews
 
 ### Page 1 — Executive Overview
-![Executive Overview](Assets/Images/dashboard1.png)
+![Executive Overview](ROI-Model-Dashboards/ROI-Dashboard-1.png)
 
 ### Page 2 — Channel & Audience Summary
-![Channel & Audience Summary](Assets/Images/dashboard2.png)
+![Channel & Audience Summary](ROI-Model-Dashboards/ROI-Dashboard-2.png)
 
 ### Page 3 — Time & Segment Trends
-![Time & Segment Trends](Assets/Images/dashboard3.png)
+![Time & Segment Trends](ROI-Model-Dashboards/ROI-Dashboard-3.png)
 
 ---
 
@@ -98,7 +96,7 @@ MARKETING-CAMPAIGN-ANALYSIS/
 
 ## Dataset Overview
 
-Located in `Data/`, the dataset contains campaign-level records with the following attributes:
+Located in `ROI-Model-Data/`, the dataset `marketing_roi_evaluation_data.xlsx` contains campaign-level records with the following attributes:
 
 | Column             | Description                                       |
 |--------------------|---------------------------------------------------|
@@ -120,7 +118,7 @@ Located in `Data/`, the dataset contains campaign-level records with the followi
 
 ## Data Cleaning
 
-All preprocessing is handled in `Code/Marketing Campaign Analysis.ipynb`. The following steps were applied:
+All preprocessing is handled in `ROI-Model-Code/marketing_roi_evaluation_model.ipynb`. The following steps were applied:
 
 - Converted the `Date` column to datetime format
 - Enforced numeric types across all quantitative columns
@@ -165,7 +163,7 @@ plt.show()
 
 ## Power BI Dashboard
 
-The `.pbix` file is located in `Power-BI-dashboard/` and is structured across three focused pages:
+The dashboard is structured across three focused pages:
 
 ### Page 1 — Executive Overview
 - KPIs: Total Campaigns, ROI, CPC, CTR, and Conversions
